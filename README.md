@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.jpg" alt="CDIT logo" width="520" />
+  <img src="/assets/logo.jpg" alt="CDIT logo" width="520" />
 </p>
 
 <h1 align="center">CDIT</h1>
@@ -41,7 +41,7 @@ AI coding agents write code fast, but they often miss subtle bugs, hardcoded sec
 ## Screenshot
 
 <p align="center">
-  <img src="screenshot.png" alt="CDIT audit report running in the terminal" width="900" />
+  <img src="/assets/screenshot.png" alt="CDIT audit report running in the terminal" width="900" />
 </p>
 
 <p align="center">
