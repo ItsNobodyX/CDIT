@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/logo.jpg" alt="CDIT logo" width="520" />
+  <img src="logo.jpg" alt="CDIT logo" width="520" />
 </p>
 
 <h1 align="center">CDIT</h1>
