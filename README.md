@@ -1,146 +1,183 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>CDIT - README</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CDIT README</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+  /* Utilitarian developer brief · Logo-led hero · Linear README flow · Space Grotesk + Inter + JetBrains Mono · Dark obsidian #0B0F17 + Teal #2DD4BF · 16px image radius · Health score & live CLI screenshot · Hairline tables */
+  :root {
+    --paper: #0b0f17;
+    --ink: #f8fafc;
+    --ink2: #cbd5e1;
+    --mute: #94a3b8;
+    --hair: #243044;
+    --accent: #2dd4bf;
+    --accent-text: #5eead4;
+    --code-bg: #111827;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    padding: 56px clamp(24px, 10.4vw, 112px) 92px;
+  }
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  .hero-logo {
+    width: 100%;
+    max-width: 680px;
+    display: block;
+    margin: 0 auto 36px;
+    border-radius: 16px;
+  }
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink);
+    border: 1px solid var(--hair);
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--code-bg);
+  }
+  .badge-accent {
+    color: var(--accent-text);
+    border-color: #134e4a;
+  }
+  .lead {
+    font-size: 18px;
+    color: var(--ink2);
+    max-width: 68ch;
+    margin-bottom: 48px;
+  }
+  .sec {
+    padding-top: 40px;
+    margin-top: 48px;
+    border-top: 1px solid var(--hair);
+  }
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 16px;
+    color: var(--ink);
+  }
+  h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    margin: 24px 0 10px;
+    color: var(--accent-text);
+  }
+  p {
+    color: var(--ink2);
+    max-width: 68ch;
+    margin-bottom: 14px;
+  }
+  ul, ol {
+    margin: 12px 0 16px 22px;
+    color: var(--ink2);
+    max-width: 68ch;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    color: var(--accent-text);
+    background: var(--code-bg);
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--hair);
+    border-radius: 8px;
+    padding: 18px 20px;
+    overflow-x: auto;
+    margin: 12px 0 20px;
+  }
+  pre code {
+    background: transparent;
+    padding: 0;
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  figure {
+    margin: 20px 0 8px;
+  }
+  figcaption {
+    font-size: 13px;
+    color: var(--mute);
+    margin-top: 10px;
+  }
+  .shot {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 8px;
+    font-size: 15px;
+  }
+  th, td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--hair);
+    vertical-align: top;
+  }
+  th {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--mute);
+  }
+  td {
+    color: var(--ink2);
+  }
+  .support-line {
+    font-size: 17px;
+    color: var(--ink);
+    border-left: 3px solid var(--accent);
+    padding-left: 16px;
+    margin: 12px 0;
+  }
+</style>
 </head>
 <body>
-  <main>
-    <p align="center">
-      <img src="assets/logo.jpg" alt="CDIT Wordmark Logo" width="680" />
-    </p>
-
-    <h1>CDIT</h1>
-
-    <p>
-      <img src="https://img.shields.io/github/stars/nikhil-kumar/cdit?style=social" alt="GitHub Stars" />
-      <img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="Python 3.11+" />
-      <img src="https://img.shields.io/badge/MCP-FastMCP-emerald" alt="MCP Compatible" />
-      <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License: MIT" />
-    </p>
-
-    <p>
-      <strong>CDIT</strong> is an independent <strong>CLI &amp; Model Context Protocol (MCP) server</strong> built with Python &amp; FastMCP. It lets AI coding agents (Claude Code, Cursor, Windsurf, Codex) get a <strong>deterministic, independent code review</strong> on the code they just wrote, without any external API keys or web UI.
-    </p>
-
-    <section>
-      <h2>Why CDIT?</h2>
-      <p>AI coding agents often overlook subtle bugs, security anti-patterns, or copy-pasted blocks in their own output. <strong>CDIT</strong> gives them (and you) a fast, offline-capable second pair of eyes:</p>
-      <ul>
-        <li><strong>Bugs &amp; Code Smells:</strong> Python AST checks (mutable defaults, bare <code>except:</code>, silent <code>pass</code>, deep nesting, long functions) + JS/TS smells (<code>var</code>, <code>console.log</code>, <code>any</code>) + optional <code>ruff</code> integration.</li>
-        <li><strong>Security Scanning:</strong> Hardcoded secrets/tokens, <code>eval()</code>/<code>exec()</code>, <code>shell=True</code>, unsafe <code>pickle</code>/<code>yaml.load</code>, SQL f-string injection, and DOM XSS (<code>innerHTML</code>).</li>
-        <li><strong>Duplicate Code Detection:</strong> Normalized sliding-window hashing across files.</li>
-        <li><strong>Project Structure &amp; Hygiene:</strong> Language LOC breakdown, largest files, and missing <code>tests</code>/<code>README</code>/<code>.gitignore</code> checks.</li>
-        <li><strong>0-100 Health Score Report:</strong> Severity-graded Markdown audit report.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Live CLI Preview</h2>
-      <p>
-        <img src="assets/screenshot.png" alt="CDIT Terminal Output" width="100%" />
-      </p>
-    </section>
-
-    <section>
-      <h2>Quick Start</h2>
-
-      <h3>1. Run as a 1-Command CLI</h3>
-      <pre><code>git clone https://github.com/nikhil-kumar/cdit.git
-cd cdit
-uv sync
-uv run cdit audit .</code></pre>
-
-      <h3>2. Connect as an MCP Server (Claude Desktop / Cursor)</h3>
-      <p>Add this to <code>claude_desktop_config.json</code> or <code>.cursor/mcp.json</code>:</p>
-      <pre><code>{
-  "mcpServers": {
-    "cdit": {
-      "command": "uv",
-      "args": ["--directory", "/ABSOLUTE/PATH/TO/cdit", "run", "cdit-mcp"]
-    }
-  }
-}</code></pre>
-    </section>
-
-    <section>
-      <h2>Available MCP Tools &amp; CLI Commands</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>MCP Tool</th>
-            <th>CLI Command</th>
-            <th>Purpose</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>audit_full_report</code></td>
-            <td><code>cdit audit &lt;path&gt;</code></td>
-            <td>Full Markdown audit report + 0-100 Health Score</td>
-          </tr>
-          <tr>
-            <td><code>audit_security</code></td>
-            <td><code>cdit security &lt;path&gt;</code></td>
-            <td>Secrets, injection, XSS, and unsafe API scan</td>
-          </tr>
-          <tr>
-            <td><code>audit_bugs_and_smells</code></td>
-            <td><code>cdit audit &lt;path&gt; --lint</code></td>
-            <td>Python AST + JS/TS smells (optional Ruff)</td>
-          </tr>
-          <tr>
-            <td><code>audit_duplicates</code></td>
-            <td><code>cdit duplicates &lt;path&gt;</code></td>
-            <td>Cross-file duplicate block detection</td>
-          </tr>
-          <tr>
-            <td><code>audit_project_structure</code></td>
-            <td><code>cdit structure &lt;path&gt;</code></td>
-            <td>Directory layout, LOC breakdown, repo hygiene</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section>
-      <h2>Sample Output</h2>
-      <pre><code># CDIT Audit Report - `my-app`
-
-**Health Score:** `66/100` | **Files:** 12 | **Lines:** 840
-
-## Severity Summary
-- **Critical:** 1 (Hardcoded Generic API Key / Secret at `config.py:4`)
-- **High:** 1 (Mutable Default Argument at `utils.py:18`)
-- **Duplicate Blocks:** 2</code></pre>
-    </section>
-
-    <section>
-      <h2>Run Tests</h2>
-      <pre><code>PYTHONPATH=src python3 -m unittest discover -s tests -v</code></pre>
-    </section>
-
-    <section>
-      <h2>Contributing</h2>
-      <p>Contributions, issues, and feature requests are welcome!</p>
-      <ol>
-        <li>Fork the repository.</li>
-        <li>Create a feature branch (<code>git checkout -b feat/new-check</code>).</li>
-        <li>Add or update unit tests in <code>tests/</code> and verify all tests pass.</li>
-        <li>Commit your changes and open a Pull Request.</li>
-      </ol>
-    </section>
-
-    <section>
-      <h2>Show Your Support</h2>
-      <p>If <strong>CDIT</strong> helps you catch bugs or ship cleaner AI-generated code, consider giving it a <strong>Star</strong> on GitHub!</p>
-    </section>
-
-    <section>
-      <h2>License</h2>
-      <p>Licensed under the <a href="LICENSE">MIT License</a> by <strong>Nikhil Kumar</strong>.</p>
-    </section>
-  </main>
-</body>
-</html>
+<main class="wrap">
+  <img class="hero-logo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEBLAEsAAD/6zpJSlAAAQAAAAEAADo/anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFudqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOjcxODY5MWQ1LTYxYTYtNzcxNC1kYTMwLTQ1OTc0MDhlZDU2YgAAABMCanVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABLSY2JvctKEWQYqogEmGCGCWQM+MIIDOjCCAsCgAwIBAgIUAJNyoQLly1pXr4u21eqAFW9U5pwwCgYIKoZIzj0EAwMwUTELMAkGA1UEBhMCVVMxEzARBgNVBAoMCkdvb2dsZSBMTEMxLTArBgNVBAMMJEdvb2dsZSBDMlBBIE1lZGlhIFNlcnZpY2VzIDFQIElDQSBHMzAeFw0yNjA4MTgxNTEyMDJaFw0yNzA4MTMxNTEyMDFaMGsxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpHb29nbGUgTExDMRwwGgYDVQQLExNHb29nbGUgU3lzdGVtIDgxMTM2MSkwJwYDVQQDEyBHb29nbGUgTWVkaWEgUHJvY2Vzc2luZyBTZXJ2aWNlczBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABACUhFB3ZYhTPEncDGR3XM9cTxQhdrQhYxqbfjPx74mGhUAAYkpzBEr+3xS2E02qQhX8XOEHeIOxhSHKBzdhxgCjggFaMIIBVjAOBgNVHQ8BAf8EBAMCBsAwHwYDVR0lBBgwFgYIKwYBBQUHAwQGCisGAQQBg+heAgEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQU8PtoEJUK20yPnK6+l8AFG4LAE8EwHwYDVR0jBBgwFoAU2nvhvbQsioXgENZrmsdK8frf9jcwbAYIKwYBBQUHAQEEYDBeMCYGCCsGAQUFBzABhhpodHRwOi8vYzJwYS1vY3NwLnBraS5nb29nLzA0BggrBgEFBQcwAoYoaHR0cDovL3BraS5nb29nL2MycGEvbWVkaWEtMXAtaWNhLWczLmNydDAXBgNVHSAEEDAOMAwGCisGAQQBg+heAQEwGQYJKwYBBAGD6F4DBAwGCisGAQQBg+heAwowMwYJKwYBBAGD6F4EBCYMJDAxOWVmMmRhLTBlYjQtNzc5Yy05ZDA2LWQ3NmVlOGI4YmJkNDAKBggqhkjOPQQDAwNoADBlAjB+mp1xWtiOIvbiBXUX5lwyGuX+/78LUm2u3BMHUrjr7Ucgd9NYejCh9i6CZWsBOSoCMQC6nMoxex4GANW+pNqlMaVlG/Pe3A+vTcLvPQiUEQVhPuGkEmuiFF9AzHF1AvnjB/5ZAuAwggLcMIICY6ADAgECAhRB+qUhR3YhWNp/myz/jf0WCR7uPjAKBggqhkjOPQQDAzBDMQswCQYDVQQGEwJVUzETMBEGA1UECgwKR29vZ2xlIExMQzEfMB0GA1UEAwwWR29vZ2xlIEMyUEEgUm9vdCBDQSBHMzAeFw0yNTA1MDgyMjM2MjZaFw0zMDA1MDgyMjM2MjZaMFExCzAJBgNVBAYTAlVTMRMwEQYDVQQKDApHb29nbGUgTExDMS0wKwYDVQQDDCRHb29nbGUgQzJQQSBNZWRpYSBTZXJ2aWNlcyAxUCBJQ0EgRzMwdjAQBgcqhkjOPQIBBgUrgQQAIgNiAAS4I+VTFKKW2qcHaXHYRLsUr5NVlaYDFHPMONPMpny6airK8KpIs6RkGs6J5ouqun6ufO3QQANZYfdfrY2rMRdF7Bbqtv+VLtVeRUIzTaALRmAlbv48KxmAuhQFRD6eQ3mjggEIMIIBBDAXBgNVHSAEEDAOMAwGCisGAQQBg+heAQEwDgYDVR0PAQH/BAQDAgEGMB8GA1UdJQQYMBYGCCsGAQUFBwMEBgorBgEEAYPoXgIBMBIGA1UdEwEB/wQIMAYBAf8CAQAwZAYIKwYBBQUHAQEEWDBWMCwGCCsGAQUFBzAChiBodHRwOi8vcGtpLmdvb2cvYzJwYS9yb290LWczLmNydDAmBggrBgEFBQcwAYYaaHR0cDovL2MycGEtb2NzcC5wa2kuZ29vZy8wHwYDVR0jBBgwFoAUnFzYiVND51rVgdsD3hl/BCoqLaowHQYDVR0OBBYEFNp74b20LIqF4BDWa5rHSvH63/Y3MAoGCCqGSM49BAMDA2cAMGQCMALG0QTc1bXdvA3W7/nV6uJw0XquQSFhURIM7ompvlxffsfCDRf1Lasf69dqgVkgewIwLTfAIoqiYMeCpXjtS3LIelmWjkhkAJbvZd1ziCKl1YwSaG8+Tzx2/Fti2f4tV33Mo2VyVmFsc6Fob2NzcFZhbHOCWQP1MIID8QoBAKCCA+owggPmBgkrBgEFBQcwAQEEggPXMIID0zCB7KFCMEAxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpHb29nbGUgTExDMRwwGgYDVQQDExNDMlBBIE9DU1AgUmVzcG9uZGVyGA8yMDI2MTEyOTE2NDQwMFowgZQwgZEwaTANBglghkgBZQMEAgEFAAQgssyQyamfMvBXXlCCvNODuNEJ0MZY4HuaHcboqhUW7SoEIJwa/V8+flyCR5a1dPJTP+OCaW+uDbdG9nAQsZU5sds9AhQAk3KhAuXLWlevi7bV6oAVb1TmnIAAGA8yMDI2MTEyOTE2NDQ0NlqgERgPMjAyNjEyMDYxNjQ0NDZaMAoGCCqGSM49BAMCA0gAMEUCIHvJi3ikH1CQ/m2g6sTLWIwax8m6cHhrhoKrMxiWS2TYAiEArC9WTTTo0ng0j8FCQoV3HsPP4ryOONa7b34qGrZARXWgggKKMIIChjCCAoIwggIHoAMCAQICFADwUfJ+cTgedj4OBp2Au++c5SVIMAoGCCqGSM49BAMDMFExCzAJBgNVBAYTAlVTMRMwEQYDVQQKDApHb29nbGUgTExDMS0wKwYDVQQDDCRHb29nbGUgQzJQQSBNZWRpYSBTZXJ2aWNlcyAxUCBJQ0EgRzMwHhcNMjYxMTI0MTU1MDE2WhcNMjYxMjI0MTU1MDE1WjBAMQswCQYDVQQGEwJVUzETMBEGA1UEChMKR29vZ2xlIExMQzEcMBoGA1UEAxMTQzJQQSBPQ1NQIFJlc3BvbmRlcjBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABDX0nX+xETkAVVE2JgtDMmEeOJac1imrgKnxggcJ/a7gRhxykQs8hxvb082mGJ/hYdTN65V8LCFfX+chbKvOF+Wjgc0wgcowDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMJMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFJL+W4flGzrHzXOCD49/Hv1ZhaHiMB8GA1UdIwQYMBaAFNp74b20LIqF4BDWa5rHSvH63/Y3MEQGCCsGAQUFBwEBBDgwNjA0BggrBgEFBQcwAoYoaHR0cDovL3BraS5nb29nL2MycGEvbWVkaWEtMXAtaWNhLWczLmNydDAPBgkrBgEFBQcwAQUEAgUAMAoGCCqGSM49BAMDA2kAMGYCMQD8eA5PCs1ZjQoQVPhhILJw544sYmGRL+2jRA3Mm1Eg4ri/3JfnPE8UuPJwcpQVFJACMQCPeABTZW/dpQ9QTsiztTQZUSNriHiechnq0UNsmIA3tOlgNN8+HvFI2tuPAufQQaVAY3BhZFkIPgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABkcGFkMkIAAPZYQHK+6kjWlThgJlxfgaRodo9YO9hVFd67J8sjcv4qat2WkqljBgxXfSH0pcK8wtiAOA3DhzktupT4FsWy6K98OhcAAAG5anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAYpjYm9ypWppbnN0YW5jZUlEeCQ5MTRhOWM4Ny0yY2UzLTk4ZjctMzU4Ni00ZGIzODY4NmZjYmF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+iZG5hbWV4Ikdvb2dsZSBDMlBBIENvcmUgR2VuZXJhdG9yIExpYnJhcnlndmVyc2lvbnUxMDMwMzc1Nzk1OjEwMzAzNzU3OTVyY3JlYXRlZF9hc3NlcnRpb25zgqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEF3iIG9m9PwQ99HtDiXNIQw/8vE2M36GhWzlFGvtveKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWscbXbxgzsQ+2FETusGrOrgn/w69kkA862OkKyAgz/Vpc2lnbmF0dXJleBlzZWxmI2p1bWJmPWMycGEuc2lnbmF0dXJlY2FsZ2ZzaGEyNTYAAAHdanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAtGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2jx0g6HrNmHHJWVzN1dGQT1AAAAbGNib3KkamV4Y2x1c2lvbnOBomVzdGFydBRmbGVuZ3RoGRcZY2FsZ2ZzaGEyNTZkaGFzaFgg7cKXM+m3Mag14Js/a8kqKYLPgMw5hudgoq5hm+cXIotjcGFkTgAAAAAAAAAAAAAAAAAAAAAA+Gp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoI0LEjlgUH52s6eix/y/8vAAAAK9jYm9yoWdhY3Rpb25zgaNmYWN0aW9ubGMycGEuY3JlYXRlZGtkZXNjcmlwdGlvbnggQ3JlYXRlZCBieSBHb29nbGUgR2VuZXJhdGl2ZSBBSS5xZGlnaXRhbFNvdXJjZVR5cGV4Rmh0dHA6Ly9jdi5pcHRjLm9yZy9uZXdzY29kZXMvZGlnaXRhbHNvdXJjZXR5cGUvdHJhaW5lZEFsZ29yaXRobWljTWVkaWEAACMyanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNzc0YjdlYi0xNDViLTJmOGEtZDc2OC00MTQ3MTg0NTc1ODAAAAAZOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAZCGNib3LShFkGKqIBJhghglkDPjCCAzowggK/oAMCAQICEziPHFyn1/UDuqeJfEn0ZV5qxo4wCgYIKoZIzj0EAwMwUTELMAkGA1UEBhMCVVMxEzARBgNVBAoMCkdvb2dsZSBMTEMxLTArBgNVBAMMJEdvb2dsZSBDMlBBIE1lZGlhIFNlcnZpY2VzIDFQIElDQSBHMzAeFw0yNjA5MDExNTI2NTBaFw0yNzA4MjcxNTI2NDlaMGsxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpHb29nbGUgTExDMRwwGgYDVQQLExNHb29nbGUgU3lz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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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
