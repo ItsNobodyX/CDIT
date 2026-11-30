@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use CDIT in your research, engineering workflow, benchmark, or software project, please cite it using the metadata below."
+type: software
+title: "CDIT: Independent CLI & FastMCP Server for Deterministic AI Code Reviews"
+abstract: >-
+  CDIT is an offline-first command-line tool and Model Context Protocol (MCP)
+  server built with Python and FastMCP. It enables AI coding agents and
+  developers to perform independent, deterministic static code audits covering
+  Python AST bugs and code smells, JavaScript/TypeScript anti-patterns,
+  hardcoded secrets and security vulnerabilities, cross-file duplicate code
+  detection, and repository structure hygiene with a 0-100 health score.
+version: 0.1.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/ItsNobodyX/CDIT"
+url: "https://github.com/ItsNobodyX/CDIT"
+authors:
+  - family-names: "Kumar"
+    given-names: "Nikhil"
+    alias: "ItsNobodyX"
+contact:
+  - family-names: "Kumar"
+    given-names: "Nikhil"
+    alias: "ItsNobodyX"
+keywords:
+  - mcp
+  - model-context-protocol
+  - fastmcp
+  - static-analysis
+  - code-review
+  - security-scanning
+  - ai-agents
+  - python
+  - cli
+preferred-citation:
+  type: software
+  title: "CDIT: Independent CLI & FastMCP Server for Deterministic AI Code Reviews"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Nikhil"
+      alias: "ItsNobodyX"
+  version: 0.1.0
+  year: 2026
+  license: MIT
+  url: "https://github.com/ItsNobodyX/CDIT"
