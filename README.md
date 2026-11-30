@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/ItsNobodyX/cdit/stargazers"><img src="https://img.shields.io/github/stars/ItsNobodyX/cdit?style=social" alt="GitHub Stars" /></a>
-  <a href="https://github.com/ItsNobodyX/cdit/network/members"><img src="https://wimg.shields.io/github/forks/ItsNobodyX/cdit?style=social" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ItsNobodyX/cdit/network/members"/></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/MCP-FastMCP-10b981" alt="MCP compatible" />
   <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License: MIT" />
