@@ -53,7 +53,7 @@ AI coding agents write code fast, but they often miss subtle bugs, hardcoded sec
 ### 1. Run as a one-command CLI
 
 ```bash
-git clone https://github.com/nikhil-kumar/cdit.git
+git clone https://github.com/ItsNobodyX/cdit.git
 cd cdit
 uv sync
 uv run cdit audit .
